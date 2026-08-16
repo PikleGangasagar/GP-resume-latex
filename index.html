@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gangasagar Pikle · Portfolio</title>
+  <!-- Font Awesome 5 (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #f4f7fc;
+      font-family: 'Segoe UI', Roboto, system-ui, -apple-system, sans-serif;
+      padding: 2rem 1rem;
+      color: #1e2a41;
+      line-height: 1.5;
+    }
+
+    .resume-card {
+      max-width: 1000px;
+      margin: 0 auto;
+      background: white;
+      border-radius: 24px;
+      box-shadow: 0 20px 40px -12px rgba(0, 20, 30, 0.25);
+      padding: 2rem 2rem 1.8rem;
+      transition: all 0.2s;
+    }
+
+    /* ----- HEADER ----- */
+    .header {
+      text-align: center;
+      border-bottom: 2px solid #eef3f8;
+      padding-bottom: 1.2rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .header h1 {
+      font-size: 2.8rem;
+      font-weight: 600;
+      letter-spacing: -0.5px;
+      color: #0b1a33;
+      margin-bottom: 0.2rem;
+    }
+
+    .header .title-line {
+      font-size: 1.1rem;
+      font-weight: 500;
+      color: #2a4b7c;
+      background: #e6edf6;
+      display: inline-block;
+      padding: 0.2rem 1.8rem;
+      border-radius: 40px;
+      margin-bottom: 0.75rem;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.8rem 1.8rem;
+      font-size: 0.95rem;
+      color: #1f3a5f;
+      margin-top: 0.3rem;
+    }
+
+    .contact-row i {
+      margin-right: 6px;
+      color: #2a5a8c;
+      width: 1.1rem;
+      text-align: center;
+    }
+
+    .contact-row a {
+      color: #1f3a5f;
+      text-decoration: none;
+      border-bottom: 1px dotted transparent;
+      transition: 0.15s;
+    }
+
+    .contact-row a:hover {
+      border-bottom-color: #2a5a8c;
+      color: #0b1a33;
+    }
+
+    /* ----- SECTION TITLE ----- */
+    .section-title {
+      font-size: 1.3rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      color: #0b1a33;
+      border-bottom: 3px solid #dde6f0;
+      padding-bottom: 0.3rem;
+      margin: 1.8rem 0 0.8rem 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .section-title i {
+      color: #2a5a8c;
+      font-size: 1.2rem;
+      width: 1.8rem;
+    }
+
+    /* ----- SUMMARY ----- */
+    .summary-text {
+      background: #f0f5fc;
+      padding: 0.9rem 1.5rem;
+      border-radius: 20px;
+      font-size: 0.98rem;
+      color: #1a2d4a;
+      margin-bottom: 0.2rem;
+      border-left: 4px solid #3b75b0;
+    }
+
+    /* ----- SKILLS (compact) ----- */
+    .skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem 1.6rem;
+      background: #f9fbfd;
+      padding: 0.8rem 1.2rem;
+      border-radius: 18px;
+      margin-top: 0.2rem;
+    }
+
+    .skills-grid .skill-group {
+      font-size: 0.95rem;
+    }
+
+    .skills-grid .skill-group strong {
+      font-weight: 600;
+      color: #0d2847;
+    }
+
+    /* ----- EXPERIENCE / EDUCATION / PROJECTS ----- */
+    .entry {
+      margin-bottom: 1.2rem;
+    }
+
+    .entry-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 0.15rem;
+    }
+
+    .entry-header .title {
+      font-weight: 600;
+      font-size: 1.05rem;
+      color: #0b1a33;
+    }
+
+    .entry-header .sub {
+      font-weight: 500;
+      color: #2a4b7c;
+    }
+
+    .entry-header .date {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: #4b6a8f;
+      background: #eaf0f7;
+      padding: 0.1rem 0.9rem;
+      border-radius: 40px;
+    }
+
+    .entry-sub {
+      font-style: italic;
+      color: #2f4d72;
+      margin-bottom: 0.3rem;
+      font-size: 0.95rem;
+    }
+
+    .entry-desc {
+      padding-left: 0.2rem;
+      list-style: none;
+    }
+
+    .entry-desc li {
+      position: relative;
+      padding-left: 1.4rem;
+      margin-bottom: 0.25rem;
+      font-size: 0.94rem;
+      color: #1d314b;
+    }
+
+    .entry-desc li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: #2a5a8c;
+      font-weight: 600;
+    }
+
+    .project-block {
+      background: #f8fafd;
+      border-radius: 16px;
+      padding: 0.8rem 1.2rem 0.6rem;
+      margin-bottom: 1.2rem;
+      border: 1px solid #e9eff5;
+    }
+
+    .project-block .proj-title {
+      font-weight: 600;
+      font-size: 1rem;
+      color: #0b1a33;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+
+    .project-block .proj-title .tech {
+      font-weight: 400;
+      font-size: 0.85rem;
+      color: #3f6188;
+      background: #e3ecf5;
+      padding: 0.05rem 1rem;
+      border-radius: 30px;
+    }
+
+    .project-block ul {
+      list-style: none;
+      margin-top: 0.3rem;
+    }
+
+    .project-block ul li {
+      position: relative;
+      padding-left: 1.4rem;
+      font-size: 0.93rem;
+      color: #1d314b;
+      margin-bottom: 0.15rem;
+    }
+
+    .project-block ul li::before {
+      content: "▹";
+      position: absolute;
+      left: 0;
+      color: #2a5a8c;
+    }
+
+    .project-block .repo-link {
+      font-size: 0.85rem;
+      margin-top: 0.3rem;
+      display: inline-block;
+      color: #1f5a8e;
+      text-decoration: none;
+      border-bottom: 1px dotted #acc2db;
+    }
+
+    .project-block .repo-link i {
+      margin-right: 6px;
+    }
+
+    .project-block .repo-link:hover {
+      color: #0b2a4a;
+      border-bottom-color: #1f5a8e;
+    }
+
+    /* small adjustments */
+    .inline-icon {
+      margin-right: 6px;
+      color: #2a5a8c;
+      width: 1.2rem;
+      text-align: center;
+    }
+
+    .badge {
+      background: #e4edf6;
+      border-radius: 30px;
+      padding: 0.1rem 1rem;
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: #1f3f64;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid #dde6f0;
+      margin: 0.5rem 0 1rem;
+    }
+
+    /* responsiveness */
+    @media (max-width: 640px) {
+      .resume-card {
+        padding: 1.2rem;
+      }
+      .header h1 {
+        font-size: 2.2rem;
+      }
+      .contact-row {
+        gap: 0.4rem 0.8rem;
+        font-size: 0.85rem;
+      }
+      .entry-header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0.15rem;
+      }
+      .skills-grid {
+        gap: 0.3rem 0.8rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="resume-card" id="app">
+
+    <!-- HEADER -->
+    <div class="header">
+      <h1>Gangasagar Pikle</h1>
+      <div class="title-line">Software Engineer · Java · Spring Boot · React</div>
+      <div class="contact-row">
+        <span><i class="fas fa-phone-alt"></i> (+91) 7385421698</span>
+        <span><i class="fas fa-envelope"></i> <a href="mailto:pikalegangasagar@gmail.com">pikalegangasagar@gmail.com</a></span>
+        <span><i class="fas fa-map-marker-alt"></i> Mumbai, Maharashtra</span>
+      </div>
+    </div>
+
+    <!-- SUMMARY (3 lines) -->
+    <div class="summary-text">
+      <i class="fas fa-quote-left" style="color:#2a5a8c; margin-right:6px; opacity:0.7;"></i>
+      Software Engineer with experience in Java, Spring Boot, and MySQL, currently building Treasury banking systems at IDBI InTech. Skilled in full-stack development, Agile practices, and building responsive, RESTful applications. A collaborative problem-solver committed to delivering efficient, scalable solutions.
+    </div>
+
+    <!-- TECHNICAL SKILLS -->
+    <div class="section-title"><i class="fas fa-code"></i> Technical Skills</div>
+    <div class="skills-grid">
+      <span class="skill-group"><strong>Languages:</strong> Java, SQL, JavaScript, HTML5, CSS, C#</span>
+      <span class="skill-group"><strong>Databases:</strong> MySQL, PL/SQL, MongoDB</span>
+      <span class="skill-group"><strong>Backend:</strong> Spring, Spring Boot, Servlet, JSP, ASP.NET, Bootstrap</span>
+      <span class="skill-group"><strong>Tools:</strong> VS Code, Eclipse IDE, IntelliJ, JIRA, Git</span>
+      <span class="skill-group"><strong>Core:</strong> SDLC, Agile/Scrum, OOPs, Web App Development, Responsive Design</span>
+    </div>
+
+    <!-- EXPERIENCE -->
+    <div class="section-title"><i class="fas fa-briefcase"></i> Professional Experience</div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="title">IDBI InTech</span>
+        <span class="date">January 2025 – Present</span>
+      </div>
+      <div class="entry-sub">Java Developer · Mumbai, Maharashtra</div>
+      <ul class="entry-desc">
+        <li>Working as a <strong>Java Developer</strong> for the <strong>Treasury Department</strong> in the banking domain, contributing to both backend and frontend development.</li>
+        <li>Developed and maintained backend services using <strong>Java</strong> and <strong>Spring MVC</strong> for Treasury applications.</li>
+        <li>Collaborated with cross-functional teams to build and support banking-domain features across the application stack.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="title">SteepGraph</span>
+        <span class="date">January 2023 – June 2023</span>
+      </div>
+      <div class="entry-sub">Software Developer Intern · Pune, Maharashtra</div>
+      <ul class="entry-desc">
+        <li>Gained hands-on experience with <strong>ARAS Innovator</strong> configuration and development during the internship.</li>
+        <li>Involved in designing data models, workflows, and life cycles for enterprise configuration management.</li>
+        <li>Configured access controls to manage permissions and security across the platform.</li>
+        <li>Developed custom methods and scripts using <strong>JavaScript</strong> and <strong>C#</strong> to extend platform functionality.</li>
+        <li>Created custom forms and reports to meet specific business requirements.</li>
+      </ul>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="section-title"><i class="fas fa-graduation-cap"></i> Education</div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="title">CDAC, Mumbai</span>
+        <span class="date">March 2024 – August 2024</span>
+      </div>
+      <div class="entry-sub">PG-DAC · Marks: <strong>66.13%</strong> · Mumbai, Maharashtra</div>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <span class="title">SGGS Institute of Engineering & Technology, Nanded</span>
+        <span class="date">2023</span>
+      </div>
+      <div class="entry-sub">B.E. Electronics & Telecommunication · Marks: <strong>68.70%</strong> · Nanded, Maharashtra</div>
+    </div>
+
+    <!-- PROJECTS -->
+    <div class="section-title"><i class="fas fa-folder-open"></i> Projects</div>
+
+    <div class="project-block">
+      <div class="proj-title">
+        <span>Leave Management System</span>
+        <span class="tech">HTML5, CSS, JS, Bootstrap, MySQL, React, Spring Boot, Java, Jira, Git</span>
+      </div>
+      <ul>
+        <li>Built a web-based application to automate the process of managing employee leave requests within an organization, enabling employees to apply for leave, managers to approve or reject requests, and HR to oversee the entire leave management process.</li>
+        <li>Actively participated in project discussions to understand requirements and built reusable code components for future use.</li>
+        <li>Contributed to performance optimization and feature development.</li>
+      </ul>
+      <a href="https://github.com/PikleGangasagar/CDAC-Project.git" target="_blank" class="repo-link"><i class="fab fa-github"></i> github.com/PikleGangasagar/CDAC-Project</a>
+    </div>
+
+    <div class="project-block">
+      <div class="proj-title">
+        <span>IoT-Based Sensing System for Monitoring & Forecasting Urban Air Quality</span>
+        <span class="tech">Electronic Circuit Design</span>
+      </div>
+      <ul>
+        <li>Developed an IoT-based sensing system to accurately monitor air quality in urban environments and provide real-time data to support air quality management decision-making.</li>
+        <li>Utilized machine learning algorithms and data analytics to build models capable of forecasting air quality in near-real-time.</li>
+      </ul>
+    </div>
+
+    <!-- footer note (optional) -->
+    <div style="margin-top: 1.8rem; font-size: 0.75rem; text-align: center; color: #6a7f9b; border-top: 1px solid #e0e8f0; padding-top: 1rem;">
+      <i class="fas fa-print" style="margin-right: 6px;"></i> Gangasagar Pikle · portfolio resume
+    </div>
+
+  </div>
+
+  <!-- small JS (interactivity for demo, e.g., click on contact) -->
+  <script>
+    (function() {
+      // just a tiny interactive touch: console greeting + click on email copies?
+      console.log('🚀 Gangasagar Pikle · portfolio ready');
+      
+      // make email click copy-to-clipboard (optional enhancement)
+      const emailLink = document.querySelector('a[href^="mailto:"]');
+      if (emailLink) {
+        emailLink.addEventListener('click', function(e) {
+          // default behaviour is fine; we just add a tiny feedback
+          const msg = '📧 Email address: pikalegangasagar@gmail.com';
+          // (no override, but show a subtle toast in console)
+          console.log(msg);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

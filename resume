@@ -100,7 +100,7 @@
 %----------HEADING-----------------------------------------------
 \begin{center}
     {\Huge \scshape Gangasagar Pikle} \\ \vspace{1pt}
-    Java Developer | Java | Spring MVC | React.JS | MySQL \\ \vspace{1pt}
+    Software Engineer | Java | Spring Boot | React.JS | MySQL \\ \vspace{1pt}
     \\ \vspace{1pt}
     \small \raisebox{-0.1\height}\faPhone\ (+91) 7385421698 ~ \raisebox{-0.2\height}\faEnvelope\  \underline{\href{mailto:pikalegangasagar@gmail.com}{pikalegangasagar@gmail.com}} ~ \raisebox{-0.1\height}\faMapMarker\ Mumbai, Maharashtra
     \vspace{-8pt}
@@ -110,28 +110,16 @@
   \resumeSubHeadingListStart
 
 {
-Software Engineer with hands-on experience in the development, integration, and implementation of web applications using Java, J2EE, Spring, Spring Boot, and Hibernate on the backend, with ASP.NET exposure and responsive front-end design using the Bootstrap CSS framework. Skilled in SDLC methodologies including Waterfall and Agile, with practical experience using IDEs such as Visual Studio Code and Eclipse. A collaborative team member with strong interpersonal, communication, and fast-learning skills, adaptive to new environments and technologies, and seeking a full-time role to contribute skills and knowledge toward organizational goals.
+\small Software Engineer with experience in Java, Spring Boot, and MySQL, currently building Treasury banking systems at IDBI InTech. Skilled in full-stack development, Agile practices, and building responsive, RESTful applications. A collaborative problem-solver committed to delivering efficient, scalable solutions.
 }
  \resumeSubHeadingListEnd
 
 
-%-----------EDUCATION-----------------------------------------------
-\section{Education}
-\resumeSubHeadingListStart
-\resumeSubheading
-{CDAC, Mumbai}{March 2024 -- August 2024}
-{PG-DAC \textbar\ Marks: \textbf{66.13\%}}{Mumbai, Maharashtra}
-
-\resumeSubheading
-{SGGS Institute of Engineering \& Technology}{2023}
-{B.Tech in Electronics \& Telecommunication \textbar\ CGPA: \textbf{6.8\%}}{Nanded, Maharashtra}
-\resumeSubHeadingListEnd
-
 
 %-----------PROGRAMMING SKILLS---------------------------------------
 \section{Technical Skills}
-\begin{itemize}[leftmargin=0in, label={}]
-\item \textbf{Languages}: Java, SQL, Javascript, HTML5, CSS, C#
+\begin{itemize}[leftmargin=0in, label={}, itemsep=0pt, parsep=0pt, topsep=0pt]
+\item \textbf{Languages}: Java, SQL, JavaScript, HTML5, CSS, C\#
 \item \textbf{Databases}: MySQL, PL/SQL, MongoDB
 \item \textbf{Backend}: Spring, Spring Boot, Servlet, JSP, ASP.NET, Bootstrap
 \item \textbf{Tools}: VS Code, Eclipse IDE, IntelliJ, JIRA, Git
@@ -182,14 +170,26 @@ Software Engineer with hands-on experience in the development, integration, and 
 \resumeSubHeadingListEnd
 
 
-%-----------PROJECTS--------------------------------------
+
+%-----------EDUCATION-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{CDAC, Mumbai}{March 2024 -- August 2024}
+{PG-DAC \textbar\ Marks: \textbf{66.13\%}}{Mumbai, Maharashtra}
+
+\resumeSubheading
+{SGGS Institute of Engineering \& Technology, Nanded (SRTM University, Nanded)}{2023}
+{B.E. in Electronics \& Telecommunication Engineering \textbar\ Marks: \textbf{68.70\%}}{Nanded, Maharashtra}
+
+%-----------PROJECTS------%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Projects}
 
 \resumeProjectHeading
 {\textbf{Leave Management System} $|$ \emph{HTML5, CSS, JS, Bootstrap, MySQL, React.JS, Spring Boot, Java, Jira, Git}}
-{}
 
-\resumeItemListStart
+
+\begin{itemize}[itemsep=0pt, parsep=0pt, topsep=0pt, leftmargin=*]
 
 \resumeItem{Built a web-based application to automate the process of managing employee leave requests within an organization, enabling employees to apply for leave, managers to approve or reject requests, and HR to oversee the entire leave management process.}
 
@@ -197,33 +197,17 @@ Software Engineer with hands-on experience in the development, integration, and 
 
 \resumeItem{Contributed to performance optimization and feature development. Repository: \url{https://github.com/PikleGangasagar/CDAC-Project.git}}
 
-\resumeItemListEnd
+\end{itemize}
 
 \resumeProjectHeading
 {\textbf{IoT-Based Sensing System for Monitoring and Forecasting Urban Air Quality} $|$ \emph{Electronic Circuit Design}}
-{}
+{}{}
 %-----------------------------------------------------------------------
-\resumeItemListStart
+\begin{itemize}[itemsep=0pt, parsep=0pt, topsep=0pt, leftmargin=*]
 
 \resumeItem{Developed an IoT-based sensing system to accurately monitor air quality in urban environments and provide real-time data to support air quality management decision-making.}
 
 \resumeItem{Utilized machine learning algorithms and data analytics to build models capable of forecasting air quality in near-real-time.}
-
-\resumeItemListEnd
-
-
-%==========Personal Abilities================================================
-%---------------------------------------------------------------------
-
-\section{Personal Abilities}
-
-\begin{itemize}[leftmargin=0.3in, itemsep=2pt]
-
-\item Ability to make sound and timely \textbf{decisions}.
-
-\item Good \textbf{communication} and \textbf{organizing} skills.
-
-\item Able to help people understand a situation quickly and clearly.
 
 \end{itemize}
 

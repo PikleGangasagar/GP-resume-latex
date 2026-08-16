@@ -119,11 +119,14 @@
 %-----------PROGRAMMING SKILLS---------------------------------------
 \section{Technical Skills}
 \begin{itemize}[leftmargin=0in, label={}, itemsep=0pt, parsep=0pt, topsep=0pt]
-\item \textbf{Languages}: Java, SQL, JavaScript, HTML5, CSS, C\#
-\item \textbf{Databases}: MySQL, PL/SQL, MongoDB
-\item \textbf{Backend}: Spring, Spring Boot, Servlet, JSP, ASP.NET, Bootstrap
-\item \textbf{Tools}: VS Code, Eclipse IDE, IntelliJ, JIRA, Git
-\item \textbf{Core Concepts}: SDLC, Agile/Scrum, OOPs, Web Application Development, Responsive Design
+\item \textbf{Languages}: Java, SQL, PL/SQL, JavaScript
+\item \textbf{Java Technologies}: Core Java, Advanced Java, JDBC, JSP, JSTL
+\item \textbf{Frameworks}: Spring, Spring MVC, Spring Boot, Hibernate, JPA
+\item \textbf{Web Technologies}: HTML, CSS, jQuery, AJAX
+\item \textbf{API \& Security}: REST APIs, Spring Security, JWT
+\item \textbf{Databases}: Oracle, MySQL
+\item \textbf{Tools}: Git, Maven, VS Code
+\item \textbf{Development Concepts}: OOP, Collections, Exception Handling, Multithreading, JDBC, RESTful Web Services, MVC Architecture
 \end{itemize}
 
 
@@ -175,40 +178,25 @@
 \section{Education}
 \resumeSubHeadingListStart
 \resumeSubheading
-{CDAC, Mumbai}{March 2024 -- August 2024}
-{PG-DAC \textbar\ Marks: \textbf{66.13\%}}{Mumbai, Maharashtra}
+{CDAC, Mumbai}{March-August 2024}
+{PG-DAC \textbar\ Score: \textbf{66.13\%}}{Mumbai, Maharashtra}
 
 \resumeSubheading
-{SGGS Institute of Engineering \& Technology, Nanded (SRTM University, Nanded)}{2023}
-{B.E. in Electronics \& Telecommunication Engineering \textbar\ Marks: \textbf{68.70\%}}{Nanded, Maharashtra}
+{SGGS Institute of Engineering \& Technology}{June 2023}
+{B.Tech in Electronics \& Telecommunication Engineering \textbar\ CGPA: \textbf{6.8}}{Nanded, Maharashtra}
 
 %-----------PROJECTS------%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Projects}
 
 \resumeProjectHeading
-{\textbf{Leave Management System} $|$ \emph{HTML5, CSS, JS, Bootstrap, MySQL, React.JS, Spring Boot, Java, Jira, Git}}
-
+{\textbf{Leave Management System} $|$ \emph{HTML5, CSS, JS, Bootstrap, MySQL, React.JS, Spring Boot, Java, Jira, Git} %$|$ \href{https://github.com/PikleGangasagar/CDAC-Project.git}{\faGithub\ Repository}
+}
+{}
 
 \begin{itemize}[itemsep=0pt, parsep=0pt, topsep=0pt, leftmargin=*]
-
 \resumeItem{Built a web-based application to automate the process of managing employee leave requests within an organization, enabling employees to apply for leave, managers to approve or reject requests, and HR to oversee the entire leave management process.}
-
 \resumeItem{Actively participated in project discussions to understand requirements and built reusable code components for future use.}
-
-\resumeItem{Contributed to performance optimization and feature development. Repository: \url{https://github.com/PikleGangasagar/CDAC-Project.git}}
-
-\end{itemize}
-
-\resumeProjectHeading
-{\textbf{IoT-Based Sensing System for Monitoring and Forecasting Urban Air Quality} $|$ \emph{Electronic Circuit Design}}
-{}{}
-%-----------------------------------------------------------------------
-\begin{itemize}[itemsep=0pt, parsep=0pt, topsep=0pt, leftmargin=*]
-
-\resumeItem{Developed an IoT-based sensing system to accurately monitor air quality in urban environments and provide real-time data to support air quality management decision-making.}
-
-\resumeItem{Utilized machine learning algorithms and data analytics to build models capable of forecasting air quality in near-real-time.}
-
+\resumeItem{Contributed to performance optimization and feature development.}
 \end{itemize}
 
 \vspace{8pt}

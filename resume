@@ -1,0 +1,232 @@
+\documentclass[letterpaper,11pt]{article}
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\usepackage{fontawesome5}
+\usepackage{multicol}
+\setlength{\multicolsep}{-3.0pt}
+\setlength{\columnsep}{-1pt}
+\input{glyphtounicode}
+
+
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.19in}
+\addtolength{\topmargin}{-.7in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%--------------------------------------------------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\classesList}[4]{
+    \item\small{
+        {#1 #2 #3 #4 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & \textbf{\small #2} \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & \textbf{\small #2}\\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-----------------------------------------------------------
+%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------HEADING-----------------------------------------------
+\begin{center}
+    {\Huge \scshape Gangasagar Pikle} \\ \vspace{1pt}
+    Java Developer | Java | Spring MVC | React.JS | MySQL \\ \vspace{1pt}
+    \\ \vspace{1pt}
+    \small \raisebox{-0.1\height}\faPhone\ (+91) 7385421698 ~ \raisebox{-0.2\height}\faEnvelope\  \underline{\href{mailto:pikalegangasagar@gmail.com}{pikalegangasagar@gmail.com}} ~ \raisebox{-0.1\height}\faMapMarker\ Mumbai, Maharashtra
+    \vspace{-8pt}
+\end{center}
+
+\section{Professional Summary}
+  \resumeSubHeadingListStart
+
+{
+Software Engineer with hands-on experience in the development, integration, and implementation of web applications using Java, J2EE, Spring, Spring Boot, and Hibernate on the backend, with ASP.NET exposure and responsive front-end design using the Bootstrap CSS framework. Skilled in SDLC methodologies including Waterfall and Agile, with practical experience using IDEs such as Visual Studio Code and Eclipse. A collaborative team member with strong interpersonal, communication, and fast-learning skills, adaptive to new environments and technologies, and seeking a full-time role to contribute skills and knowledge toward organizational goals.
+}
+ \resumeSubHeadingListEnd
+
+
+%-----------EDUCATION-----------------------------------------------
+\section{Education}
+\resumeSubHeadingListStart
+\resumeSubheading
+{CDAC, Mumbai}{March 2024 -- August 2024}
+{PG-DAC \textbar\ Marks: \textbf{66.13\%}}{Mumbai, Maharashtra}
+
+\resumeSubheading
+{SGGS Institute of Engineering \& Technology}{2023}
+{B.Tech in Electronics \& Telecommunication \textbar\ CGPA: \textbf{6.8\%}}{Nanded, Maharashtra}
+\resumeSubHeadingListEnd
+
+
+%-----------PROGRAMMING SKILLS---------------------------------------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0in, label={}]
+\item \textbf{Languages}: Java, SQL, Javascript, HTML5, CSS, C#
+\item \textbf{Databases}: MySQL, PL/SQL, MongoDB
+\item \textbf{Backend}: Spring, Spring Boot, Servlet, JSP, ASP.NET, Bootstrap
+\item \textbf{Tools}: VS Code, Eclipse IDE, IntelliJ, JIRA, Git
+\item \textbf{Core Concepts}: SDLC, Agile/Scrum, OOPs, Web Application Development, Responsive Design
+\end{itemize}
+
+
+ 
+%-----------EXPERIENCE---------------------------------------------------
+\section{Professional Experience}
+\resumeSubHeadingListStart
+
+\resumeSubheading
+{IDBI InTech}{January 2025 -- Present}
+{Java Developer}{Mumbai, Maharashtra}
+
+\resumeItemListStart
+%--------------------------------------
+
+\resumeItem{Working as a \textbf{Java Developer} for the \textbf{Treasury Department} in the banking domain, contributing to both backend and frontend development.}
+
+\resumeItem{Developed and maintained backend services using \textbf{Java} and \textbf{Spring MVC} for Treasury applications.}
+
+\resumeItem{Collaborated with cross-functional teams to build and support banking-domain features across the application stack.}
+
+\resumeItemListEnd
+
+\resumeSubheading
+{SteepGraph}{January 2023 -- June 2023}
+{Software Developer Intern}{Pune, Maharashtra}
+
+\resumeItemListStart
+%--------------------------------------
+
+\resumeItem{Gained hands-on experience with \textbf{ARAS Innovator} configuration and development during the internship.}
+
+\resumeItem{Involved in designing data models, workflows, and life cycles for enterprise configuration management.}
+
+\resumeItem{Configured access controls to manage permissions and security across the platform.}
+
+\resumeItem{Developed custom methods and scripts using \textbf{JavaScript} and \textbf{C\#} to extend platform functionality.}
+
+\resumeItem{Created custom forms and reports to meet specific business requirements.}
+
+%----------------------------------
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+
+%-----------PROJECTS--------------------------------------
+\section{Projects}
+
+\resumeProjectHeading
+{\textbf{Leave Management System} $|$ \emph{HTML5, CSS, JS, Bootstrap, MySQL, React.JS, Spring Boot, Java, Jira, Git}}
+{}
+
+\resumeItemListStart
+
+\resumeItem{Built a web-based application to automate the process of managing employee leave requests within an organization, enabling employees to apply for leave, managers to approve or reject requests, and HR to oversee the entire leave management process.}
+
+\resumeItem{Actively participated in project discussions to understand requirements and built reusable code components for future use.}
+
+\resumeItem{Contributed to performance optimization and feature development. Repository: \url{https://github.com/PikleGangasagar/CDAC-Project.git}}
+
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{IoT-Based Sensing System for Monitoring and Forecasting Urban Air Quality} $|$ \emph{Electronic Circuit Design}}
+{}
+%-----------------------------------------------------------------------
+\resumeItemListStart
+
+\resumeItem{Developed an IoT-based sensing system to accurately monitor air quality in urban environments and provide real-time data to support air quality management decision-making.}
+
+\resumeItem{Utilized machine learning algorithms and data analytics to build models capable of forecasting air quality in near-real-time.}
+
+\resumeItemListEnd
+
+
+%==========Personal Abilities================================================
+%---------------------------------------------------------------------
+
+\section{Personal Abilities}
+
+\begin{itemize}[leftmargin=0.3in, itemsep=2pt]
+
+\item Ability to make sound and timely \textbf{decisions}.
+
+\item Good \textbf{communication} and \textbf{organizing} skills.
+
+\item Able to help people understand a situation quickly and clearly.
+
+\end{itemize}
+
+\vspace{8pt}
+
+\end{document}

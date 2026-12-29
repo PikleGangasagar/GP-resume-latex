@@ -4,58 +4,42 @@
 \usepackage{titlesec}
 \usepackage{marvosym}
 \usepackage[usenames,dvipsnames]{color}
-\usepackage{verbatim}
 \usepackage{enumitem}
 \usepackage[hidelinks]{hyperref}
 \usepackage{fancyhdr}
 \usepackage[english]{babel}
 \usepackage{tabularx}
 \usepackage{fontawesome5}
-\usepackage{multicol}
-\setlength{\multicolsep}{-3.0pt}
-\setlength{\columnsep}{-1pt}
 \input{glyphtounicode}
 
-
-
 \pagestyle{fancy}
-\fancyhf{} % clear all header and footer fields
+\fancyhf{}
 \fancyfoot{}
 \renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
 
-% Adjust margins
+% Adjust margins for 1-page fit
 \addtolength{\oddsidemargin}{-0.6in}
 \addtolength{\evensidemargin}{-0.5in}
 \addtolength{\textwidth}{1.19in}
-\addtolength{\topmargin}{-.7in}
-\addtolength{\textheight}{1.4in}
+\addtolength{\topmargin}{-.75in}
+\addtolength{\textheight}{1.45in}
 
 \urlstyle{same}
-
 \raggedbottom
 \raggedright
 \setlength{\tabcolsep}{0in}
 
-% Sections formatting
 \titleformat{\section}{
-  \vspace{-4pt}\scshape\raggedright\large\bfseries
-}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+  \vspace{-6pt}\scshape\raggedright\large\bfseries
+}{}{0em}{}[\color{black}\titlerule \vspace{-4pt}]
 
-% Ensure that generate pdf is machine readable/ATS parsable
 \pdfgentounicode=1
 
-%--------------------------------------------------------------------
 % Custom commands
 \newcommand{\resumeItem}[1]{
   \item\small{
     {#1 \vspace{-2pt}}
-  }
-}
-
-\newcommand{\classesList}[4]{
-    \item\small{
-        {#1 #2 #3 #4 \vspace{-2pt}}
   }
 }
 
@@ -64,141 +48,123 @@
     \begin{tabular*}{1.0\textwidth}[t]{l@{\extracolsep{\fill}}r}
       \textbf{#1} & \textbf{\small #2} \\
       \textit{\small#3} & \textit{\small #4} \\
-    \end{tabular*}\vspace{-7pt}
-}
-
-\newcommand{\resumeSubSubheading}[2]{
-    \item
-    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
-      \textit{\small#1} & \textit{\small #2} \\
-    \end{tabular*}\vspace{-7pt}
+    \end{tabular*}\vspace{-6pt}
 }
 
 \newcommand{\resumeProjectHeading}[2]{
     \item
-    \begin{tabular*}{1.001\textwidth}{l@{\extracolsep{\fill}}r}
+    \begin{tabular*}{1.0\textwidth}{l@{\extracolsep{\fill}}r}
       \small#1 & \textbf{\small #2}\\
-    \end{tabular*}\vspace{-7pt}
+    \end{tabular*}\vspace{-5pt}
 }
-
-\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
 
 \renewcommand\labelitemi{$\vcenter{\hbox{\tiny$\bullet$}}$}
 \renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
 
 \newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.0in, label={}]}
 \newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
-\newcommand{\resumeItemListStart}{\begin{itemize}}
-\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
-
-%-----------------------------------------------------------
-%%%%%%  RESUME STARTS HERE  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
-
+\newcommand{\resumeItemListStart}{\begin{itemize}[leftmargin=0.15in, itemsep=1pt, parsep=0pt, topsep=2pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-4pt}}
 
 \begin{document}
 
 %----------HEADING-----------------------------------------------
 \begin{center}
     {\Huge \scshape Gangasagar Pikle} \\ \vspace{1pt}
-    Software Engineer | Java | Spring Boot | React.JS | MySQL \\ \vspace{1pt}
-    \\ \vspace{1pt}
-    \small \raisebox{-0.1\height}\faPhone\ (+91) 7385421698 ~ \raisebox{-0.2\height}\faEnvelope\  \underline{\href{mailto:pikalegangasagar@gmail.com}{pikalegangasagar@gmail.com}} ~ \raisebox{-0.1\height}\faMapMarker\ Mumbai, Maharashtra
+    Java Full Stack Developer | Spring Boot | Microservices | REST API | Javascript \\ \vspace{1pt}
+    \small \raisebox{-0.1\height}\faPhone\ (+91) 7385421698 ~ \raisebox{-0.2\height}\faEnvelope\ \underline{\href{mailto:pikalegangasagar@gmail.com}{pikalegangasagar@gmail.com}} ~ \raisebox{-0.1\height}\faMapMarker\ Mumbai, Maharashtra, India
     \vspace{-8pt}
 \end{center}
 
+%----------SUMMARY-----------------------------------------------
 \section{Professional Summary}
   \resumeSubHeadingListStart
-
-{
-\small Software Engineer with experience in Java, Spring Boot, and MySQL, currently building Treasury banking systems at IDBI InTech. Skilled in full-stack development, Agile practices, and building responsive, RESTful applications. A collaborative problem-solver committed to delivering efficient, scalable solutions.
-}
+\small Java full stack developer with 2+ years of experience building and modernizing enterprise \textbf{Treasury banking} applications at IDBI InTech. Experienced in migrating legacy Struts modules to Spring MVC and contributing to a full Spring Boot revamp. Skilled in REST API integration, Oracle SQL/PLSQL, and production troubleshooting with exposure to security remediation and release support.
  \resumeSubHeadingListEnd
 
-
-
-%-----------PROGRAMMING SKILLS---------------------------------------
+%-----------TECHNICAL SKILLS---------------------------------------
 \section{Technical Skills}
-\begin{itemize}[leftmargin=0in, label={}, itemsep=0pt, parsep=0pt, topsep=0pt]
-\item \textbf{Languages}: Java, SQL, PL/SQL, JavaScript
-\item \textbf{Java Technologies}: Core Java, Advanced Java, JDBC, JSP, JSTL
-\item \textbf{Frameworks}: Spring, Spring MVC, Spring Boot, Hibernate, JPA
-\item \textbf{Web Technologies}: HTML, CSS, jQuery, AJAX
-\item \textbf{API \& Security}: REST APIs, Spring Security, JWT
+\begin{itemize}[leftmargin=0in, label={}, itemsep=1pt, parsep=0pt, topsep=1pt]
+\item \textbf{Languages}: Java, SQL, PL/SQL, JavaScript, C\# (basic)
+\item \textbf{Backend}: Spring Boot, Spring MVC, Spring Security, Hibernate, JPA, REST APIs, JWT
 \item \textbf{Databases}: Oracle, MySQL
-\item \textbf{Tools}: Git, Maven, VS Code
-\item \textbf{Development Concepts}: OOP, Collections, Exception Handling, Multithreading, JDBC, RESTful Web Services, MVC Architecture
+\item \textbf{Frontend}: JSP, HTML5, CSS3, JavaScript, jQuery, AJAX, React.js
+\item \textbf{Tools}: Git, GitHub, Maven, Postman, Eclipse, Jira (Agile/Scrum), SVN, JUnit, Docker (basic)
+\item \textbf{Concepts}: OOP, Collections, Exception Handling, Multithreading, Microservices (basic)
 \end{itemize}
 
-
- 
-%-----------EXPERIENCE---------------------------------------------------
+%-----------EXPERIENCE-----------------------------------------------
 \section{Professional Experience}
 \resumeSubHeadingListStart
 
 \resumeSubheading
-{IDBI InTech}{January 2025 -- Present}
-{Java Developer}{Mumbai, Maharashtra}
+{IDBI InTech}{Jan 2025 -- Present}
+{Java Developer (Executive - Technology Delivery - Treasury}{Mumbai, Maharashtra}
 
 \resumeItemListStart
-%--------------------------------------
-
-\resumeItem{Working as a \textbf{Java Developer} for the \textbf{Treasury Department} in the banking domain, contributing to both backend and frontend development.}
-
-\resumeItem{Developed and maintained backend services using \textbf{Java} and \textbf{Spring MVC} for Treasury applications.}
-
-\resumeItem{Collaborated with cross-functional teams to build and support banking-domain features across the application stack.}
-
+\resumeItem{\textbf{Migrated} legacy Struts modules incrementally to \textbf{Spring MVC} and \textbf{Delivered} revamped e-Treasury features using \textbf{Spring Boot} and \textbf{Java 25} across e-Treasury, e-CSGL, and G-Sec (government securities) applications.}
+\resumeItem{\textbf{Analyzed} assigned change requests and Business Requirement Specifications (BRS) to implement new features, prepare Functional Specification Documents (FSDs), and validate changes through test documentation.}
+\resumeItem{\textbf{Delivered} end-to-end UI customizations and new pages using JavaScript, HTML, CSS, AJAX, and jQuery, integrating frontend form validations with backend REST APIs.}
+\resumeItem{\textbf{Enhanced} backend business logic, validations, master-data workflows, and \textbf{JasperReports}, writing optimized Oracle SQL queries and PL/SQL procedures.}
+\resumeItem{\textbf{Resolved} \textbf production issues for bank users by debugging root causes via configuration adjustments or code fixes, supporting post-deployment validation and Disaster Recovery (DR) drills.}
+\resumeItem{Closed Vulnerability Assessment (VA) and AppSec findings and walked the security team through application architecture and functionality.
+}
 \resumeItemListEnd
+\resumeSubHeadingListEnd
 
-\resumeSubheading
-{SteepGraph}{January 2023 -- June 2023}
-{Software Developer Intern}{Pune, Maharashtra}
+%-----------PROJECTS-----------------------------------------------
+\section{Projects}
+\resumeSubHeadingListStart
 
-\resumeItemListStart
-%--------------------------------------
+\resumeProjectHeading
+{\textbf{e-Treasury Modernization} (IDBI InTech, Professional Project) $|$ Java, Spring Boot, REST APIs, Oracle PL/SQL, JSP, JS}{}
+\vspace{-12pt}
+\begin{itemize}[itemsep=2pt, parsep=0pt, topsep=0pt, leftmargin=0.15in]
+\resumeItem{Migrated legacy Struts modules to Spring MVC in phases, keeping existing Treasury workflows stable for users.}
+\resumeItem{Contributed to the application revamp on Spring Boot and Java 25, building REST APIs and Oracle PL/SQL changes.}
+\resumeItem{Delivered UI and report enhancements (JSP, jQuery/AJAX, JasperReports) from business requirements.}
+\end{itemize}
 
-\resumeItem{Gained hands-on experience with \textbf{ARAS Innovator} configuration and development during the internship.}
 
-\resumeItem{Involved in designing data models, workflows, and life cycles for enterprise configuration management.}
+\resumeProjectHeading
+{\textbf{Virtual Wardrobe Backend System} $|$ Java,Spring boot, MySQL, Flyway, JWT, JPA, Junit     $|$  \href{https://github.com/PikleGangasagar/virtual-wardrobe}{\faGithub\ GitHub}}{}
+\vspace{-12pt}
+\begin{itemize}[itemsep=0pt, parsep=0pt, topsep=0pt, leftmargin=0.15in]
+\resumeItem{Built secure REST APIs for user registration/login and CRUD operations for clothing items, categories, images, and outfits.}
+\end{itemize}
+\vspace{-16pt}
 
-\resumeItem{Configured access controls to manage permissions and security across the platform.}
-
-\resumeItem{Developed custom methods and scripts using \textbf{JavaScript} and \textbf{C\#} to extend platform functionality.}
-
-\resumeItem{Created custom forms and reports to meet specific business requirements.}
-
-%----------------------------------
-\resumeItemListEnd
+\resumeProjectHeading
+{\textbf{Leave Management System} $|$ Java, Spring Boot, React.js, REST APIs, MySQL, Git $|$ \href{}{\faGithub\ GitHub}}{} 
+\vspace{-12pt}
+\begin{itemize}[itemsep=0pt, parsep=0pt, topsep=0pt, leftmargin=0.15in]
+\resumeItem{Built full-stack leave workflows enabling employees to submit requests via React.js forms and managers/HR to approve, reject, or monitor requests via Spring Boot REST APIs.}
+\end{itemize}
 
 \resumeSubHeadingListEnd
 
 
 
-%-----------EDUCATION-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%-----------EDUCATION-----------------------------------------------
 \section{Education}
 \resumeSubHeadingListStart
 \resumeSubheading
-{CDAC, Mumbai}{March-August 2024}
+{Centre for Development of Advanced Computing (CDAC), Mumbai}{2024}
 {PG-DAC \textbar\ Score: \textbf{66.13\%}}{Mumbai, Maharashtra}
 
 \resumeSubheading
-{SGGS Institute of Engineering \& Technology}{June 2023}
-{B.Tech in Electronics \& Telecommunication Engineering \textbar\ CGPA: \textbf{6.8}}{Nanded, Maharashtra}
+{SGGS Institute of Engineering and Technology, Nanded}{2023}
+{B.Tech in Electronics \& Telecommunication Engineering \textbar\ Score: \textbf{68.7\%}}{Nanded, Maharashtra}
+\resumeSubHeadingListEnd
 
-%-----------PROJECTS------%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section{Projects}
 
-\resumeProjectHeading
-{\textbf{Leave Management System} $|$ \emph{HTML5, CSS, JS, Bootstrap, MySQL, React.JS, Spring Boot, Java, Jira, Git} %$|$ \href{https://github.com/PikleGangasagar/CDAC-Project.git}{\faGithub\ Repository}
-}
-{}
-
-\begin{itemize}[itemsep=0pt, parsep=0pt, topsep=0pt, leftmargin=*]
-\resumeItem{Built a web-based application to automate the process of managing employee leave requests within an organization, enabling employees to apply for leave, managers to approve or reject requests, and HR to oversee the entire leave management process.}
-\resumeItem{Actively participated in project discussions to understand requirements and built reusable code components for future use.}
-\resumeItem{Contributed to performance optimization and feature development.}
+%-----------CERTIFICATIONS-----------------------------------------
+\section{Certifications}
+\begin{itemize}[leftmargin=0in, label={}, itemsep=1pt, parsep=0pt, topsep=1pt]
+\item \small \textbf{Spring Boot and Microservices Java Backend for Professionals} -- GeeksForGeeks
+\item \small \textbf{Digital Banking} -- Indian Institute of Banking \& Finance (IIBF)
 \end{itemize}
 
-\vspace{8pt}
+
 
 \end{document}
